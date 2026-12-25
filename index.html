@@ -1,145 +1,275 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Reyoshal Jude J. – Mechatronics & Automation Portfolio</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Semi+Condensed:wght@500;600;700&display=swap" rel="stylesheet">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080b09">
+<meta name="description" content="Reyoshal Jude J — Mechatronics and Automation Engineering portfolio.">
+<title>Reyoshal Jude J — Engineer / Builder</title>
 <style>
-:root{--bg:#F3F5F4;--paper:#FFFFFF;--ink:#14201F;--muted:#4A5B59;--line:#B9C4C2;--accent:#00798A;
-box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#101817;--paper:#162120;--ink:#E6EEEC;--muted:#9DB0AD;--line:#2E3E3C;--accent:#4FC3CF}}
-:root[data-theme="dark"]{color-scheme:dark;--bg:#101817;--paper:#162120;--ink:#E6EEEC;--muted:#9DB0AD;--line:#2E3E3C;--accent:#4FC3CF}
-html{scroll-padding-top:env(safe-area-inset-top,0px)}
-*,*::before,*::after{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 "Barlow",system-ui,-apple-system,"Segoe UI",sans-serif}
-.wrap{max-width:920px;margin:0 auto;padding:0 24px}
-h1,h2,h3{font-family:"Barlow Semi Condensed","Barlow",system-ui,sans-serif;margin:0;line-height:1.1}
-header{padding:72px 0 48px;border-bottom:2px solid var(--ink)}
-h1{font-size:clamp(44px,9vw,92px);font-weight:700;letter-spacing:-.01em}
-.role{font-size:clamp(19px,2.6vw,24px);color:var(--muted);max-width:34em;margin:20px 0 28px}
-.contact{display:flex;flex-wrap:wrap;gap:12px}
-.contact a{color:var(--ink);text-decoration:none;border:1.5px solid var(--ink);padding:9px 16px;font-weight:500}
-.contact a:hover,.contact a:focus-visible{background:var(--accent);border-color:var(--accent);color:var(--bg);outline:none}
-.contact span{padding:10px 4px;color:var(--muted)}
-section{padding:56px 0 8px}
-h2{font-size:30px;font-weight:600;margin-bottom:24px;padding-bottom:10px;border-bottom:1px solid var(--line)}
-p{margin:0 0 16px;max-width:68ch}
-.sheet{background:var(--paper);border:1.5px solid var(--ink);margin-bottom:28px}
-.sheet .body{padding:22px 24px 20px}
-.sheet h3{font-size:26px;font-weight:600;margin-bottom:8px}
-.sheet p{margin:0;color:var(--muted)}
-.tb{display:grid;grid-template-columns:1fr 1fr 2fr;border-top:1.5px solid var(--ink)}
-.tb div{padding:10px 24px;border-right:1px solid var(--line);font-weight:500}
-.tb div:last-child{border-right:0}
-.tb small{display:block;font-size:13px;color:var(--accent);font-weight:600}
-.job{display:grid;grid-template-columns:200px 1fr;gap:8px 32px;padding:0 0 28px}
-.job h3{font-size:22px;font-weight:600}
-.job .when{color:var(--muted);font-size:15px}
-.job ul,.team ul{margin:0;padding-left:20px;max-width:68ch}
-.job li,.team li{margin-bottom:6px}
-.skills{display:grid;grid-template-columns:200px 1fr;border-top:1px solid var(--line)}
-.skills dt,.skills dd{margin:0;padding:12px 0;border-bottom:1px solid var(--line)}
-.skills dt{font-weight:600;color:var(--accent)}
-.edu{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;align-items:baseline}
-footer{padding:56px 0 64px;color:var(--muted);font-size:15px}
-@media (max-width:640px){.tb{grid-template-columns:1fr 1fr}.tb div:nth-child(2){border-right:0}.tb div:last-child{grid-column:1/-1;border-top:1px solid var(--line)}
-.job,.skills{grid-template-columns:1fr}.skills dt{border-bottom:0;padding-bottom:0}.job{gap:4px}}
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+:root{--paper:#f4f1e8;--ink:#17251e;--green:#174b36;--lime:#c5f36b;--muted:#777d72;--line:#d8d5ca;--white:#fffdf7;--mono:'DM Mono',monospace;--sans:'DM Sans',sans-serif;--display:'Space Grotesk',sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);overflow-x:hidden;cursor:none}a{color:inherit;text-decoration:none}button{font:inherit;cursor:none}.cursor{position:fixed;z-index:99;pointer-events:none;width:12px;height:12px;border-radius:50%;background:var(--lime);mix-blend-mode:difference;transform:translate(-50%,-50%);transition:width .2s,height .2s}.cursor.big{width:46px;height:46px}.progress{position:fixed;top:0;left:0;height:3px;background:var(--green);width:0;z-index:100}
+.wrap{width:min(1280px,calc(100% - 72px));margin:auto}.mono{font:10px var(--mono);letter-spacing:.11em;text-transform:uppercase}.muted{color:var(--muted)}
+nav{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);position:relative;z-index:10}.logo{font:700 21px var(--display);letter-spacing:-.08em}.logo span{color:#6a8c42}.navlinks{display:flex;gap:30px;font-size:12px}.navlinks a{position:relative}.navlinks a:after{content:"";position:absolute;left:0;bottom:-6px;height:1px;width:0;background:var(--green);transition:.3s}.navlinks a:hover:after{width:100%}.nav-right{display:flex;align-items:center;gap:15px}.availability{display:flex;align-items:center;gap:8px;font:10px var(--mono);text-transform:uppercase}.availability i{width:7px;height:7px;border-radius:50%;background:#7aa34a;box-shadow:0 0 0 4px #7aa34a20}.menu{display:none;border:1px solid var(--line);background:transparent;padding:8px 12px}
+.hero{min-height:calc(100svh - 76px);padding:72px 0 55px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:5vw;position:relative}.hero:after{content:"";position:absolute;width:35vw;height:35vw;max-width:530px;max-height:530px;border-radius:50%;background:#dce5c8;right:1%;top:12%;z-index:0;filter:blur(1px);opacity:.8}.hero-copy,.hero-art{position:relative;z-index:1}.eyebrow{display:flex;align-items:center;gap:12px;color:var(--green)}.eyebrow:before{content:"";width:34px;height:1px;background:var(--green)}h1{font:600 clamp(64px,9vw,132px)/.86 var(--display);letter-spacing:-.095em;margin:31px 0 28px}.hero h1 .outline{color:transparent;-webkit-text-stroke:1.5px var(--green)}.hero-desc{font-size:clamp(15px,1.5vw,19px);line-height:1.65;max-width:530px;color:#59635a}.hero-bottom{display:flex;align-items:center;gap:24px;margin-top:34px}.round-link{display:inline-flex;align-items:center;gap:16px;border:1px solid var(--green);padding:14px 19px;border-radius:50px;font-size:12px;transition:.25s}.round-link b{font-size:17px;font-weight:400}.round-link:hover{background:var(--green);color:var(--paper);transform:translateY(-3px)}.hero-index{font:10px var(--mono);color:var(--muted)}.hero-art{max-width:530px;margin-left:auto;width:100%;height:min(68vh,650px);min-height:430px}.portrait-shell{position:absolute;inset:4% 8% 7% 9%;overflow:hidden;border-radius:48% 48% 8px 8px;background:#d0d9c7;box-shadow:22px 22px 0 var(--green);transform:rotate(2deg)}.portrait-shell img{width:100%;height:100%;object-fit:cover;object-position:center 25%;filter:saturate(.78);transform:scale(1.04);transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}.hero-art:hover img{transform:scale(1.1)}.stamp{position:absolute;right:-2%;top:8%;width:112px;height:112px;border-radius:50%;background:var(--lime);display:grid;place-items:center;text-align:center;font:10px var(--mono);line-height:1.5;transform:rotate(12deg);animation:spin 24s linear infinite}.stamp strong{font:700 22px var(--display);display:block}@keyframes spin{to{transform:rotate(372deg)}}.art-caption{position:absolute;bottom:1%;left:0;background:var(--paper);padding:13px 17px;font:10px var(--mono);line-height:1.7;box-shadow:0 8px 30px #17251e12}
+.ticker{overflow:hidden;background:var(--green);color:var(--paper);padding:18px 0;white-space:nowrap}.ticker-track{display:flex;width:max-content;animation:marquee 32s linear infinite}.ticker span{font:12px var(--mono);letter-spacing:.12em;text-transform:uppercase;padding:0 26px}.ticker i{font-style:normal;color:var(--lime)}@keyframes marquee{to{transform:translateX(-50%)}}
+section{padding:120px 0}.section-top{display:flex;justify-content:space-between;align-items:end;margin-bottom:48px;gap:30px}.section-top h2{font:600 clamp(42px,6vw,78px)/.95 var(--display);letter-spacing:-.08em;margin:13px 0 0}.section-top p{max-width:360px;font-size:14px;line-height:1.7;color:var(--muted);margin:0}.label{color:#69844c}
+.projects{background:#eae7dc}.project-controls{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:23px}.filter{border:1px solid #c9c9ba;background:transparent;padding:9px 15px;border-radius:30px;font:10px var(--mono);text-transform:uppercase;color:#566157;transition:.2s}.filter.active,.filter:hover{background:var(--green);border-color:var(--green);color:white}.project-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.project{min-height:330px;background:var(--white);padding:29px;position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;border:1px solid #e4e0d5;transition:transform .45s cubic-bezier(.2,.8,.2,1),box-shadow .45s}.project:hover{transform:translateY(-7px);box-shadow:0 22px 50px #253b2914}.project[hidden]{display:none}.project-head{display:flex;justify-content:space-between;align-items:center}.project-no{font:11px var(--mono);color:var(--muted)}.project-symbol{font-size:40px;color:#9cb47a;transition:transform .5s}.project:hover .project-symbol{transform:rotate(20deg) scale(1.15)}.project h3{font:600 clamp(24px,3vw,36px)/1.05 var(--display);letter-spacing:-.06em;max-width:470px;margin:0 0 12px}.project p{font-size:13px;line-height:1.65;color:#72796e;max-width:550px;margin:0}.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:21px}.tags span{font:9px var(--mono);padding:6px 9px;background:#edf0e7;color:#4d6446;border-radius:2px}.project-foot{display:flex;justify-content:space-between;align-items:center;margin-top:25px}.status{font:9px var(--mono);text-transform:uppercase;letter-spacing:.1em;color:#6c854a}.arrow{width:32px;height:32px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;transition:.2s}.project:hover .arrow{background:var(--green);color:white;border-color:var(--green)}
+.numbers{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.number{padding:28px 30px;border-right:1px solid var(--line)}.number:first-child{padding-left:0}.number:last-child{border:0}.number strong{font:600 clamp(36px,5vw,62px) var(--display);letter-spacing:-.07em}.number span{display:block;font:10px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-top:4px}
+.experience{background:var(--green);color:var(--paper)}.experience .section-top p{color:#bdc9bc}.experience .label{color:var(--lime)}.timeline{border-top:1px solid #ffffff35}.job{display:grid;grid-template-columns:190px 1fr 1.2fr;gap:30px;padding:34px 0;border-bottom:1px solid #ffffff35;align-items:start;transition:padding .3s}.job:hover{padding-left:12px}.job-date{font:10px var(--mono);color:var(--lime);line-height:1.8}.job h3{font:600 26px var(--display);letter-spacing:-.05em;margin:0 0 6px}.job-role{font-size:12px;color:#bdc9bc}.job ul{margin:0;padding-left:18px;color:#d4ddd1;font-size:12px;line-height:1.8}.job li{padding-bottom:5px}
+.skills{display:grid;grid-template-columns:.8fr 1.2fr;gap:7vw}.skills-intro h2{font:600 clamp(42px,5.5vw,70px)/.95 var(--display);letter-spacing:-.08em;margin:15px 0 22px}.skills-intro p{font-size:14px;line-height:1.8;color:var(--muted);max-width:350px}.skill-list{border-top:1px solid var(--line)}.skill-row{display:grid;grid-template-columns:190px 1fr;gap:20px;padding:21px 0;border-bottom:1px solid var(--line)}.skill-row h3{font:10px var(--mono);text-transform:uppercase;letter-spacing:.08em;margin:4px 0;color:#71854d}.skill-row p{margin:0;font-size:14px;line-height:1.7}
+.education{background:#eae7dc}.edu-card{display:flex;justify-content:space-between;align-items:center;padding:34px;background:var(--white);gap:30px}.edu-card h3{font:600 26px var(--display);letter-spacing:-.05em;margin:8px 0}.edu-card p{font-size:13px;color:var(--muted);margin:0}.cgpa{font:600 54px var(--display);letter-spacing:-.08em;color:var(--green);text-align:right}.cgpa small{display:block;font:9px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.activities{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}.activity{background:var(--white);padding:25px}.activity h3{font:600 20px var(--display);margin:0 0 8px}.activity p{font-size:12px;line-height:1.7;color:var(--muted);margin:0}
+.contact{background:var(--lime);padding:90px 0}.contact-inner{display:flex;justify-content:space-between;align-items:end;gap:40px}.contact h2{font:600 clamp(55px,9vw,112px)/.83 var(--display);letter-spacing:-.1em;margin:18px 0 20px}.contact p{font-size:14px;max-width:400px;line-height:1.7}.contact-links{min-width:280px;display:flex;flex-direction:column}.contact-links a{padding:14px 0;border-bottom:1px solid #91b34a;font-size:14px;display:flex;justify-content:space-between}.contact-links a span{font-size:18px}
+footer{padding:25px 0;display:flex;justify-content:space-between;gap:20px;font:9px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.reveal{opacity:0;transform:translateY(35px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}.reveal.visible{opacity:1;transform:translateY(0)}.delay1{transition-delay:.12s}.delay2{transition-delay:.24s}
+@media(max-width:850px){.wrap{width:calc(100% - 42px)}.hero{grid-template-columns:1fr;gap:35px;padding-top:65px}.hero-art{width:min(100%,470px);height:520px;margin:0 auto}.hero:after{width:60vw;height:60vw;top:46%;right:5%}.job{grid-template-columns:130px 1fr}.job ul{grid-column:2}.skills{grid-template-columns:1fr;gap:35px}.contact-inner{align-items:start;flex-direction:column}.contact-links{width:100%}}
+@media(max-width:600px){body{cursor:auto}.cursor{display:none}button{cursor:pointer}.wrap{width:calc(100% - 34px)}nav{height:66px}.navlinks{display:none;position:absolute;top:66px;left:-17px;right:-17px;background:var(--paper);padding:22px;flex-direction:column;border-bottom:1px solid var(--line)}.navlinks.open{display:flex}.menu{display:block;cursor:pointer}.availability{font-size:8px}.hero{min-height:auto;padding:60px 0 55px}h1{font-size:clamp(62px,18vw,90px)}.hero-art{height:420px;min-height:0;width:92%}.stamp{width:86px;height:86px;font-size:8px}.stamp strong{font-size:18px}.hero-bottom{gap:13px;flex-wrap:wrap}.section-top{display:block;margin-bottom:32px}.section-top p{margin-top:17px}.project-grid{grid-template-columns:1fr}.project{min-height:300px;padding:23px}.numbers{grid-template-columns:repeat(3,1fr)}.number{padding:20px 10px}.number strong{font-size:34px}.number span{font-size:8px}.job{grid-template-columns:1fr;gap:12px;padding:27px 0}.job ul{grid-column:auto}.skill-row{grid-template-columns:1fr;gap:7px}.edu-card{padding:24px;align-items:start;flex-direction:column}.cgpa{text-align:left;font-size:45px}.activities{grid-template-columns:1fr}.contact{padding:65px 0}.contact-links{min-width:0}footer{flex-direction:column}.hero-desc{font-size:15px}section{padding:78px 0}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+
+.control-lab{background:#f4f1e8;padding:112px 0 125px;position:relative;overflow:hidden}
+.lab-panel{background:#14251d;color:#f4f1e8;border-radius:4px;padding:25px 32px 0;position:relative;overflow:hidden;box-shadow:0 24px 70px #17251e18}
+.lab-panel:before{content:"";position:absolute;inset:0;background-image:linear-gradient(#ffffff08 1px,transparent 1px),linear-gradient(90deg,#ffffff08 1px,transparent 1px);background-size:34px 34px;mask-image:linear-gradient(90deg,black,transparent 90%);pointer-events:none}
+.lab-top,.lab-bottom{position:relative;z-index:1;display:flex;justify-content:space-between;align-items:center;gap:15px;color:#b4c4b0;font-size:9px}
+.live-indicator{display:flex;align-items:center;gap:8px;color:#c5f36b}.live-indicator i{width:7px;height:7px;background:#c5f36b;border-radius:50%;box-shadow:0 0 12px #c5f36b;animation:pulse 1.5s infinite}
+@keyframes pulse{50%{opacity:.35;box-shadow:0 0 2px #c5f36b}}
+.lab-main{display:grid;grid-template-columns:1fr .8fr;align-items:center;gap:6vw;padding:25px 3vw 30px;position:relative;z-index:1}
+.motor-stage{min-height:340px;display:grid;place-items:center;position:relative}
+.motor-svg{width:min(100%,300px);position:relative;z-index:1;filter:drop-shadow(0 18px 25px #0003)}
+.rotor{transform-origin:130px 130px;animation:rotorSpin 1.8s linear infinite;animation-play-state:running}
+.orbit{position:absolute;border:1px solid #c5f36b45;border-radius:50%;width:310px;height:310px;animation:orbitPulse 4s ease-in-out infinite}
+.orbit-b{width:355px;height:355px;border-style:dashed;animation-direction:reverse;animation-duration:9s}
+@keyframes rotorSpin{to{transform:rotate(360deg)}}
+@keyframes orbitPulse{50%{transform:scale(1.06);opacity:.35}}
+.motor-label{position:absolute;bottom:0;color:#91a88b;font-size:9px}
+.lab-controls{max-width:410px;width:100%;justify-self:center}
+.control-heading{display:flex;justify-content:space-between;align-items:end;margin-bottom:22px}.control-heading strong{font:600 54px/.9 var(--display);letter-spacing:-.08em;color:#c5f36b}.control-heading strong span{font-size:20px}
+.speed-slider{width:100%;accent-color:#c5f36b;cursor:pointer;height:5px}
+.range-labels{display:flex;justify-content:space-between;color:#91a88b;font-size:8px;margin-top:10px}
+.readouts{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid #ffffff2b;border-bottom:1px solid #ffffff2b;margin-top:30px;padding:18px 0;gap:15px}
+.readouts span{display:block;color:#91a88b;font-size:8px;margin-bottom:8px}.readouts strong{font:500 17px var(--display);color:#f4f1e8}.readouts small{font:9px var(--mono);color:#91a88b}
+.direction-btn{margin-top:20px;border:1px solid #c5f36b80;background:transparent;color:#c5f36b;padding:12px 16px;font:10px var(--mono);letter-spacing:.08em;transition:.2s}.direction-btn:hover{background:#c5f36b;color:#14251d}
+.lab-note{font-size:10px;line-height:1.6;color:#91a88b;margin-top:16px}
+.lab-bottom{border-top:1px solid #ffffff2b;padding:17px 0;font-size:8px;flex-wrap:wrap}.lab-bottom b{color:#c5f36b;font-weight:400}
+@media(max-width:760px){.lab-main{grid-template-columns:1fr;gap:12px}.motor-stage{min-height:300px}.motor-svg{width:250px}.orbit{width:265px;height:265px}.orbit-b{width:300px;height:300px}.lab-controls{max-width:500px}.lab-panel{padding:22px 20px 0}.lab-bottom{gap:8px}.control-heading strong{font-size:45px}}
+@media(prefers-reduced-motion:reduce){.rotor,.orbit,.live-indicator i{animation:none!important}}
+
+
+:root{--paper:#080b09;--ink:#eff5ee;--green:#a8ff36;--lime:#b5ff3b;--muted:#98a49a;--line:#27332b;--white:#111813}
+body{background:#080b09;color:#eff5ee}
+nav{border-color:#263129}.logo span{color:#a8ff36}.navlinks a:after{background:#a8ff36}
+.hero:after{background:#122119;opacity:.95}.eyebrow{color:#b5ff3b}.eyebrow:before{background:#b5ff3b}
+.hero h1 .outline{-webkit-text-stroke-color:#b5ff3b}.hero-desc{color:#aab7ac}
+.round-link{border-color:#a8ff36;color:#b5ff3b}.round-link:hover{background:#a8ff36;color:#071008}
+.hero-index,.muted{color:#8d9b90}.portrait-shell{background:#17231a;box-shadow:22px 22px 0 #a8ff36}.portrait-shell img{filter:saturate(.75) contrast(1.04)}
+.stamp{background:#b5ff3b;color:#071008}.art-caption{background:#101711;color:#dce8dc}
+.ticker{background:#a8ff36;color:#071008}.ticker i{color:#315b13}
+.label{color:#b5ff3b}.section-top p{color:#9eaaa0}
+.projects,.education{background:#0b100d}
+.project{background:#111914;border-color:#29362d;color:#eef5ed}.project p{color:#a4b0a5}
+.project:hover{border-color:#8eea32;box-shadow:0 22px 50px #0008}
+.project-symbol{color:#a8ff36}.tags span{background:#1b2a1d;color:#b7f77b}.status{color:#b5ff3b}.arrow{border-color:#3b4a3d}
+.filter{border-color:#3a493d;color:#b5c1b5}.filter.active,.filter:hover{background:#a8ff36;border-color:#a8ff36;color:#071008}
+.number{border-color:#29362d}.number strong{color:#b5ff3b}.number span{color:#8e9b90}
+.experience{background:#101a13}.experience .section-top p{color:#b4c1b4}.experience .label{color:#b5ff3b}
+.timeline,.job{border-color:#344537}.job-date{color:#b5ff3b}.job-role{color:#b9c7b9}.job ul{color:#d3ddd2}
+.skills-intro p{color:#a3afa5}.skill-list,.skill-row{border-color:#29362d}.skill-row h3{color:#b5ff3b}
+.edu-card,.activity{background:#111914;border:1px solid #29362d}.edu-card p,.activity p{color:#a4b0a5}.cgpa{color:#b5ff3b}
+.contact{background:#a8ff36;color:#071008}.contact-links a{border-color:#689d24}.contact .mono{color:#254a0b}
+footer{color:#839087}
+.menu{color:#eaf2e9;border-color:#344238}.navlinks.open{background:#080b09;border-color:#263129}
+.work-motion{background:#080b09;padding:112px 0 120px;overflow:hidden}
+.work-scenes{display:grid;grid-template-columns:1fr;gap:18px}
+.scene-card{display:grid;grid-template-columns:.75fr 1.25fr;min-height:400px;background:#101812;border:1px solid #29382d;overflow:hidden;position:relative}
+.scene-card:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(110deg,#b5ff3608,transparent 50%)}
+.scene-copy{padding:40px 34px;display:flex;flex-direction:column;align-items:flex-start;position:relative;z-index:1}
+.scene-kicker{font-size:9px;color:#b5ff3b;display:flex;align-items:center;gap:9px}
+.scene-dot{width:6px;height:6px;border-radius:50%;background:#b5ff3b;box-shadow:0 0 12px #b5ff3b}
+.scene-copy h3{font:600 clamp(30px,4vw,49px)/.98 var(--display);letter-spacing:-.07em;margin:26px 0 15px;color:#f1f6ef}
+.scene-copy p{font-size:13px;line-height:1.8;color:#a8b5a9;max-width:370px;margin:0}
+.scene-tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:23px}
+.scene-tags span{font:8px var(--mono);color:#c2ff81;border:1px solid #3c5639;padding:7px 8px}
+.scene-link{font:9px var(--mono);letter-spacing:.08em;color:#b5ff3b;margin-top:auto;padding-top:26px}
+.scene-link:hover{color:#fff}
+.scene-visual{position:relative;display:flex;align-items:center;justify-content:center;min-height:360px;background:#0c130e;overflow:hidden}
+.scene-visual:before{content:"";position:absolute;inset:0;background-image:linear-gradient(#b5ff360a 1px,transparent 1px),linear-gradient(90deg,#b5ff360a 1px,transparent 1px);background-size:24px 24px;mask-image:radial-gradient(ellipse,black,transparent 85%)}
+.scene-visual svg{width:100%;max-width:650px;position:relative;z-index:1}
+.visual-label,.visual-foot{position:absolute;z-index:2;left:22px;right:22px;color:#728574;font-size:8px;letter-spacing:.12em}
+.visual-label{top:18px}.visual-foot{bottom:15px;display:flex;justify-content:space-between}
+.wire{fill:none;stroke:#35583a;stroke-width:2;stroke-dasharray:6 6;animation:wireFlow 1.3s linear infinite}
+.wire-b{animation-duration:1.8s}.wire-c{animation-duration:2s}
+@keyframes wireFlow{to{stroke-dashoffset:-24}}
+.machine-box{fill:#17251b;stroke:#60804c;stroke-width:1.5}
+.machine-screen,.plc-face{fill:url(#plcScreen);stroke:#4f7147;stroke-width:1}
+.chart-line{fill:none;stroke:#b5ff3b;stroke-width:2;filter:url(#greenGlow);stroke-dasharray:90;stroke-dashoffset:90;animation:drawLine 2.8s ease-in-out infinite alternate}
+@keyframes drawLine{to{stroke-dashoffset:0}}
+.led{fill:#b5ff3b;filter:url(#greenGlow);animation:ledBlink 1.4s infinite}.led-two{animation-delay:.4s}.led-three{animation-delay:.8s}
+@keyframes ledBlink{50%{opacity:.2}}
+.svg-label{fill:#e8f5e6;font:600 12px var(--mono)}.svg-micro{fill:#819884;font:8px var(--mono)}.svg-value{fill:#b5ff3b;font:600 12px var(--mono)}
+.plc-slots rect{fill:#b5ff3b;opacity:.65;animation:ledBlink 1.5s infinite}.hmi-screen{fill:#0a130d;stroke:#62804e}.hmi-progress{stroke:#b5ff3b;stroke-width:3;stroke-linecap:round}
+.signal-node{fill:#b5ff3b;filter:url(#greenGlow)}.data-pulse{fill:#d4ff9d;filter:url(#greenGlow)}
+.fixture-plate{fill:url(#fixtureMetal);stroke:#71905e;stroke-width:2}.fixture-edge{fill:#344536;stroke:#77975d;stroke-width:1}
+.fixture-title-box{fill:#142319;stroke:#75984e}.fixture-leader{stroke:#a8ff36;stroke-dasharray:3 4}
+.fixture-corner circle{fill:#a8ff36;stroke:#0b120d;stroke-width:3}
+.bolt{fill:#293a2d;stroke:#9ac76d;stroke-width:1.5}.bolt-center{fill:#b5ff3b;opacity:.7}
+.bolt.active .bolt{fill:#b5ff3b;stroke:#e2ffc1;filter:url(#boltGlow)}.bolt.active .bolt-center{fill:#0a120c;opacity:1}
+.scan-line{stroke:#b5ff3b;stroke-width:2;filter:url(#boltGlow);opacity:.8;animation:scanDown 3.8s ease-in-out infinite}
+@keyframes scanDown{0%{transform:translateY(0);opacity:0}15%{opacity:.9}85%{opacity:.9}100%{transform:translateY(165px);opacity:0}}
+.work-disclaimer{font-size:8px;color:#657568;margin-top:18px;letter-spacing:.08em}
+@media(max-width:850px){.scene-card{grid-template-columns:1fr}.scene-copy{padding:30px 26px}.scene-visual{min-height:300px}.scene-link{padding-top:22px}}
+@media(max-width:600px){.work-motion{padding:78px 0}.scene-visual{min-height:260px}.visual-foot{font-size:7px}.scene-card{min-height:0}.scene-copy h3{font-size:36px}.hero:after{background:#14251a}.portrait-shell{box-shadow:12px 12px 0 #a8ff36}}
+
+.project-grid .project:last-child:nth-child(odd){grid-column:1/-1}
+.hero .hero-art{height:auto;min-height:0}.profile{background:#111914;border:1px solid #29362d;border-radius:8px;padding:32px;box-shadow:14px 14px 0 #a8ff36;transition:transform .4s}.profile:hover{transform:translateY(-6px)}.profile h2{font:600 30px var(--display);letter-spacing:-.04em;margin:0 0 12px;color:#b5ff3b}.profile p{font-size:14px;line-height:1.7;color:#c3cec4;margin:0 0 20px}.profile dl{margin:0}.profile dl div{display:grid;grid-template-columns:100px 1fr;gap:14px;padding:13px 0;border-top:1px solid #29362d}.profile dt{font:10px var(--mono);text-transform:uppercase;color:#8e9b90;padding-top:3px}.profile dd{margin:0;font-size:13px;line-height:1.55}
+@media(max-width:600px){.hero .hero-art{width:calc(100% - 12px);margin:0 12px 0 0}.profile{padding:22px}.profile dl div{grid-template-columns:1fr;gap:4px}}
 </style>
 </head>
 <body>
-<header><div class="wrap">
-<h1>Reyoshal Jude J.</h1>
-<p class="role">Mechatronics and Automation student building robots, embedded systems and industrial controls.</p>
-<div class="contact">
-<a href="mailto:reyoshal@gmail.com">reyoshal@gmail.com</a>
-<a href="tel:+919345199673">+91 93451 99673</a>
-<span>Chennai, Tamil Nadu, India</span>
-</div>
-</div></header>
+<div class="progress" id="progress"></div><div class="cursor" id="cursor"></div>
+<header class="wrap"><nav><a class="logo" href="#top">RJ<span>®</span></a><div class="navlinks" id="navlinks"><a href="#work">SELECTED WORK</a><a href="#experience">EXPERIENCE</a><a href="#skills">CAPABILITIES</a><a href="#about">ABOUT</a><a href="#contact">CONTACT</a></div><div class="nav-right"><div class="availability"><i></i> OPEN TO OPPORTUNITIES</div><button class="menu" id="menu">MENU</button></div></nav></header>
+<main>
+<section class="hero wrap" id="top">
+ <div class="hero-copy">
+  <div class="eyebrow mono">MECHATRONICS · AUTOMATION · ROBOTICS</div>
+  <h1>Design.<br><span class="outline">Engineer.</span><br>Make it<br>matter<span style="color:#8da96a">.</span></h1>
+  <p class="hero-desc">I'm Reyoshal — a Mechatronics &amp; Automation engineering student drawn to the space where mechanical systems, electronics and intelligent control come together.</p>
+  <div class="hero-bottom"><a class="round-link" href="#work">EXPLORE MY WORK <b>↘</b></a><span class="hero-index">CHENNAI, INDIA<br>13°04' N / 80°16' E</span></div>
+ </div>
+ <div class="hero-art"><div class="profile"><h2>About me</h2><p>I enjoy taking an idea from a CAD sketch to hardware that moves: designing the mechanism, wiring the electronics and writing the control logic. I like finding out why a first prototype fails and making the next one better.</p><dl><div><dt>Studying</dt><dd>B.Tech Mechatronics and Automation, VIT Chennai, 2023–2027. CGPA 8.62</dd></div><div><dt>Interned at</dt><dd>Allison Transmission India and Pricol Limited</dd></div><div><dt>Building</dt><dd>Robotic arm, solar tracker, energy monitor, wall-climbing rover</dd></div><div><dt>Team result</dt><dd>6th of 72 teams worldwide, NASA HERC 2026</dd></div><div><dt>Tools</dt><dd>SolidWorks, Fusion 360, Arduino, PLC, Python, MATLAB</dd></div></dl></div></div>
+</section>
+<div class="ticker"><div class="ticker-track"><span>MECHANICAL DESIGN <i>✳</i></span><span>INDUSTRIAL AUTOMATION <i>✳</i></span><span>ROBOTICS <i>✳</i></span><span>EMBEDDED SYSTEMS <i>✳</i></span><span>CONTROL ENGINEERING <i>✳</i></span><span>MECHANICAL DESIGN <i>✳</i></span><span>INDUSTRIAL AUTOMATION <i>✳</i></span><span>ROBOTICS <i>✳</i></span><span>EMBEDDED SYSTEMS <i>✳</i></span><span>CONTROL ENGINEERING <i>✳</i></span></div></div>
+<section class="projects" id="work"><div class="wrap">
+ <div class="section-top reveal"><div><div class="mono label">01 / SELECTED WORK</div><h2>Ideas into<br>engineered reality.</h2></div><p>A selection of projects exploring mechanisms, automation and connected systems. Each one is a chance to test an idea in the real world.</p></div>
+ <div class="project-controls reveal"><button class="filter active" data-filter="all">ALL PROJECTS</button><button class="filter" data-filter="robotics">ROBOTICS</button><button class="filter" data-filter="embedded">EMBEDDED / IOT</button><button class="filter" data-filter="energy">ENERGY</button><button class="filter" data-filter="mechanisms">MECHANISMS</button></div>
+ <div class="project-grid">
+  <article class="project reveal" data-category="robotics"><div class="project-head"><span class="project-no">PROJECT / 001</span><span class="project-symbol">⌘</span></div><div><h3>5-DOF Robotic Arm<br>with Gear Gripper</h3><p>A serial arm designed in CAD with 3D-printed links and base. A gear-based gripper moves both jaws in sync, and Arduino PWM drives the MG995 servos for pick-and-place. A regulated external supply fixed unstable operation.</p><div class="tags"><span>ARDUINO</span><span>MG995 SERVOS</span><span>3D PRINTING</span><span>CAD</span></div></div><div class="project-foot"><span class="status">● COMPLETED</span><span class="arrow">↗</span></div></article>
+  <article class="project reveal delay1" data-category="energy embedded"><div class="project-head"><span class="project-no">PROJECT / 002</span><span class="project-symbol">☼</span></div><div><h3>Dual-Axis<br>Solar Tracker</h3><p>Four LDR sensors and an Arduino UNO steer two servos on a 3D-printed mount, turning the panel horizontally and vertically toward the strongest light.</p><div class="tags"><span>ARDUINO UNO</span><span>LDR SENSORS</span><span>SERVOS</span><span>3D PRINTING</span></div></div><div class="project-foot"><span class="status">● COMPLETED</span><span class="arrow">↗</span></div></article>
+  <article class="project reveal" data-category="embedded energy"><div class="project-head"><span class="project-no">PROJECT / 003</span><span class="project-symbol">⌁</span></div><div><h3>IoT Smart Appliance<br>Energy Monitor</h3><p>An ESP8266 reads voltage, current, power, energy, frequency and power factor from a PZEM-004T over UART, serves a local web dashboard and logs to ThingSpeak about every 15 s. MATLAB estimates the electricity cost.</p><div class="tags"><span>ESP8266</span><span>PZEM-004T V3.0</span><span>THINGSPEAK</span><span>MATLAB</span></div></div><div class="project-foot"><span class="status">● COMPLETED</span><span class="arrow">↗</span></div></article>
+  <article class="project reveal delay1" data-category="robotics"><div class="project-head"><span class="project-no">PROJECT / 004</span><span class="project-symbol">◉</span></div><div><h3>Vortex-Adhesion<br>Wall-Climbing Rover</h3><p>A 1.5 kg four-wheel rover with rocker suspension, timing-belt differential and silicone sealing skirt, with adhesion, power and leakage limits sized analytically. The first prototype lacked suction; better sealing and a stronger motor and supply are next.</p><div class="tags"><span>ROCKER SUSPENSION</span><span>TIMING BELT</span><span>ADHESION</span><span>CAD</span></div></div><div class="project-foot"><span class="status">● ITERATING</span><span class="arrow">↗</span></div></article>
+  <article class="project reveal" data-category="mechanisms"><div class="project-head"><span class="project-no">PROJECT / 005</span><span class="project-symbol">⊘</span></div><div><h3>Suspension-Responsive<br>Steering Stabilizer</h3><p>A CAD-modelled, solenoid-actuated rod that locks the handlebar when suspension travel is excessive, to curb motorcycle tank-slapper.</p><div class="tags"><span>CAD</span><span>SOLENOID</span><span>VEHICLE SAFETY</span></div></div><div class="project-foot"><span class="status">● DESIGN</span><span class="arrow">↗</span></div></article>
+ </div>
+</div></section>
 
-<main class="wrap">
-<section id="about">
-<h2>Profile</h2>
-<p>I’m a B.Tech student with hands-on experience in mechanical design, robotic systems, embedded electronics and industrial automation. I work in CAD, build rover mechanisms, and integrate and test hardware and sensors.</p>
-<p>I’m interested in mechanical prototyping, robotics and control system development.</p>
+
+<section class="work-motion" id="industry-work">
+ <div class="wrap">
+  <div class="section-top reveal"><div><div class="mono label">02 / INSIDE THE WORK</div><h2>Real systems.<br>Real engineering.</h2></div><p>Two animated engineering stories inspired by the work you actually did during your internships — not generic tech effects.</p></div>
+  <div class="work-scenes">
+   <article class="scene-card pricol-scene reveal">
+    <div class="scene-copy">
+     <div class="scene-kicker mono"><span class="scene-dot"></span> INTERNSHIP / 01 · PRICOL LIMITED</div>
+     <h3>From PLC logic<br>to live plant data.</h3>
+     <p>Electrical circuits, Omron PLC programming and an energy-monitoring simulation using an NJ101 PLC and NA5 HMI.</p>
+     <div class="scene-tags"><span>OMRON NJ101</span><span>NA5 HMI</span><span>STRUCTURED TEXT</span><span>SYSMAC STUDIO</span></div>
+     <a class="scene-link" href="https://pricol.com/manufacturing-overview/" target="_blank" rel="noopener">EXPLORE PRICOL MANUFACTURING ↗</a>
+    </div>
+    <div class="scene-visual plc-visual" aria-label="Animated conceptual illustration of a PLC and HMI energy monitoring setup">
+     <div class="visual-label mono">ENERGY MONITORING / CONCEPT</div>
+     <svg viewBox="0 0 620 360" role="img" aria-label="PLC panel connected to HMI display with animated signal paths">
+      <defs>
+       <linearGradient id="plcScreen" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#142d20"/><stop offset="1" stop-color="#07110b"/></linearGradient>
+       <filter id="greenGlow"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+      </defs>
+      <path class="wire wire-a" d="M68 182 H175 V120 H245 M175 182 V260 H245"/>
+      <path class="wire wire-b" d="M372 120 H455 V170 H550 M372 260 H455 V210 H550"/>
+      <path class="wire wire-c" d="M305 80 V35 H455 V85"/>
+      <rect x="38" y="120" width="130" height="126" rx="7" class="machine-box"/>
+      <rect x="51" y="137" width="104" height="70" rx="3" class="machine-screen"/>
+      <path d="M61 190 L78 178 L92 184 L111 155 L130 166 L145 148" class="chart-line"/>
+      <circle cx="65" cy="224" r="4" class="led led-one"/><circle cx="83" cy="224" r="4" class="led led-two"/><circle cx="101" cy="224" r="4" class="led led-three"/>
+      <text x="103" y="260" text-anchor="middle" class="svg-micro">POWER METER</text>
+      <rect x="245" y="68" width="127" height="105" rx="6" class="machine-box"/>
+      <rect x="258" y="82" width="101" height="53" rx="3" class="plc-face"/>
+      <g class="plc-slots"><rect x="264" y="144" width="9" height="17"/><rect x="277" y="144" width="9" height="17"/><rect x="290" y="144" width="9" height="17"/><rect x="303" y="144" width="9" height="17"/><rect x="316" y="144" width="9" height="17"/><rect x="329" y="144" width="9" height="17"/><rect x="342" y="144" width="9" height="17"/></g>
+      <text x="308" y="103" text-anchor="middle" class="svg-label">NJ101 PLC</text>
+      <text x="308" y="119" text-anchor="middle" class="svg-micro">CONTROL UNIT</text>
+      <rect x="245" y="216" width="127" height="90" rx="6" class="machine-box"/>
+      <rect x="257" y="228" width="103" height="53" rx="3" class="plc-face"/>
+      <g fill="#a6ef68"><circle cx="270" cy="292" r="3"/><circle cx="284" cy="292" r="3"/><circle cx="298" cy="292" r="3"/></g>
+      <text x="308" y="250" text-anchor="middle" class="svg-label">I / O</text><text x="308" y="265" text-anchor="middle" class="svg-micro">SENSOR SIGNALS</text>
+      <rect x="455" y="85" width="132" height="154" rx="7" class="machine-box"/>
+      <rect x="466" y="98" width="110" height="111" rx="4" class="hmi-screen"/>
+      <text x="521" y="116" text-anchor="middle" class="svg-micro">LIVE ENERGY DATA</text>
+      <text x="476" y="140" class="svg-micro">VOLTAGE</text><text x="565" y="140" text-anchor="end" class="svg-value">230 V</text>
+      <text x="476" y="160" class="svg-micro">CURRENT</text><text x="565" y="160" text-anchor="end" class="svg-value">4.2 A</text>
+      <text x="476" y="180" class="svg-micro">POWER</text><text x="565" y="180" text-anchor="end" class="svg-value">0.96 kW</text>
+      <path d="M477 195 H565" stroke="#345d3d"/><path d="M477 195 H544" class="hmi-progress"/>
+      <text x="521" y="229" text-anchor="middle" class="svg-micro">NA5 HMI</text>
+      <circle cx="175" cy="182" r="5" class="signal-node"/><circle cx="455" cy="170" r="5" class="signal-node"/>
+      <circle class="data-pulse pulse-a" r="5"><animateMotion dur="3.2s" repeatCount="indefinite" path="M68 182 H175 V120 H245"/></circle>
+      <circle class="data-pulse pulse-b" r="5"><animateMotion dur="3.8s" repeatCount="indefinite" path="M372 120 H455 V170 H550"/></circle>
+      <circle class="data-pulse pulse-c" r="5"><animateMotion dur="4.1s" repeatCount="indefinite" path="M372 260 H455 V210 H550"/></circle>
+     </svg>
+     <div class="visual-foot mono"><span>FIELD INPUT → PLC LOGIC</span><span>PLC → HMI VISUALISATION</span></div>
+    </div>
+   </article>
+   <article class="scene-card allison-scene reveal">
+    <div class="scene-copy">
+     <div class="scene-kicker mono"><span class="scene-dot"></span> INTERNSHIP / 02 · ALLISON TRANSMISSION</div>
+     <h3>Precision in every<br>part and process.</h3>
+     <p>Exposure to CNC machining, material handling and assembly — plus a SolidWorks-designed 36-bolt continuity testing fixture.</p>
+     <div class="scene-tags"><span>36-BOLT FIXTURE</span><span>SOLIDWORKS</span><span>CNC</span><span>ASSEMBLY</span></div>
+     <a class="scene-link" href="https://www.allisontransmission.com/" target="_blank" rel="noopener">EXPLORE ALLISON TRANSMISSION ↗</a>
+    </div>
+    <div class="scene-visual fixture-visual" aria-label="Animated conceptual illustration of a 36-position bolt continuity testing fixture">
+     <div class="visual-label mono">36-POINT CONTINUITY FIXTURE / CONCEPT</div>
+     <svg viewBox="0 0 620 360" role="img" aria-label="Fixture plate with 36 bolt positions and animated inspection scan">
+      <defs><linearGradient id="fixtureMetal" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#29372e"/><stop offset=".5" stop-color="#101a13"/><stop offset="1" stop-color="#26372a"/></linearGradient><filter id="boltGlow"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+      <path d="M92 65 L506 65 L550 104 L550 290 L506 325 L92 325 L58 290 L58 104Z" class="fixture-plate"/>
+      <path d="M92 65 L506 65 L550 104 L58 104Z" class="fixture-edge"/>
+      <g class="fixture-bolts">
+       <g id="bolt-grid"></g>
+      </g>
+      <path class="scan-line" d="M75 112 H535"/>
+      <g class="fixture-corner"><circle cx="82" cy="89" r="7"/><circle cx="526" cy="89" r="7"/><circle cx="82" cy="299" r="7"/><circle cx="526" cy="299" r="7"/></g>
+      <rect x="190" y="15" width="240" height="34" rx="4" class="fixture-title-box"/>
+      <text x="310" y="37" text-anchor="middle" class="svg-label">SOLIDWORKS · TEST FIXTURE</text>
+      <path d="M310 49 V65" class="fixture-leader"/>
+      <text x="310" y="348" text-anchor="middle" class="svg-micro">36 POSITIONS · COMPONENT VERIFICATION</text>
+     </svg>
+     <div class="visual-foot mono"><span>INSPECT / VERIFY</span><span>36 POSITIONS</span></div>
+    </div>
+   </article>
+  </div>
+  <p class="work-disclaimer mono">VISUALS ARE ORIGINAL CONCEPTUAL ILLUSTRATIONS OF THE WORK DESCRIBED — NOT PHOTOGRAPHS OR PROPRIETARY COMPANY EQUIPMENT.</p>
+ </div>
 </section>
 
-<section id="projects">
-<h2>Projects</h2>
 
-<article class="sheet"><div class="body">
-<h3>Vortex Suction Wall-Climbing Robot</h3>
-<p>A wall-climbing robot with a four-wheel rocker suspension and a vortex-based impeller for adhesion. I’m developing the mechanical components and a flexible silicone sealing skirt that limits air leakage and copes with uneven surfaces.</p>
-</div>
-<div class="tb"><div><small>Status</small>Ongoing</div><div><small>Discipline</small>Mechanical design</div><div><small>Key parts</small>Rocker suspension, vortex impeller, silicone skirt</div></div></article>
-
-<article class="sheet"><div class="body">
-<h3>5-DOF Robotic Arm</h3>
-<p>An Arduino-based robotic arm with servo-driven joints, built for coordinated multi-axis movement under embedded control.</p>
-</div>
-<div class="tb"><div><small>Status</small>Completed</div><div><small>Discipline</small>Robotics</div><div><small>Key parts</small>Arduino, servo motors</div></div></article>
-
-<article class="sheet"><div class="body">
-<h3>Gesture-Controlled Home Automation</h3>
-<p>A Raspberry Pi system that reads hand gestures to switch lights and fans through relays.</p>
-</div>
-<div class="tb"><div><small>Status</small>Completed</div><div><small>Discipline</small>Embedded systems</div><div><small>Key parts</small>Raspberry Pi, relay switching</div></div></article>
-
-<article class="sheet"><div class="body">
-<h3>IoT Smart Appliance Energy Monitoring System</h3>
-<p>Measures electrical parameters with a PZEM-004T V3.0 and an ESP8266 for real-time monitoring. The ESP8266 hosts a web server and sends data to ThingSpeak for cloud storage and visualization.</p>
-</div>
-<div class="tb"><div><small>Status</small>Completed</div><div><small>Discipline</small>IoT, sensing</div><div><small>Key parts</small>PZEM-004T V3.0, ESP8266, ThingSpeak</div></div></article>
-</section>
-
-<section id="experience">
-<h2>Industrial experience</h2>
-<div class="job">
-<div><h3>Allison Transmission India Pvt. Ltd.</h3><div class="when">Summer Intern, Maintenance Department<br>Chennai · May – Jun 2026</div></div>
-<ul>
-<li>Observed automated manufacturing operations across CNC machining, material handling and assembly.</li>
-<li>Studied maintenance practices, troubleshooting, TPM, OEE and reliability metrics including MTBF and MTTR.</li>
-<li>Designed a 36-bolt continuity testing fixture in SolidWorks for component verification.</li>
-</ul></div>
-<div class="job">
-<div><h3>Pricol Limited</h3><div class="when">Summer Intern, Corporate Manufacturing Engineering<br>Coimbatore · Jun – Jul 2025</div></div>
-<ul>
-<li>Observed electrical panel wiring and PLC-based workstations in industrial automation systems.</li>
-<li>Designed electrical circuits in SolidWorks Electrical and developed ladder logic in Omron Sysmac Studio.</li>
-<li>Simulated an energy monitoring system using an NJ101 PLC and NA5 HMI with Structured Text.</li>
-</ul></div>
-</section>
-
-<section id="team">
-<h2>Team activity</h2>
-<div class="job team">
-<div><h3>MOVIS, Special Team</h3><div class="when">Human Exploration Rover Challenge (HERC)<br>2025 – 2026</div></div>
-<ul>
-<li>Contributed to rover chassis design and rocker-bogie suspension development through CAD modeling and structural subsystem design.</li>
-<li>Part of the team that placed 6th among 72 teams worldwide, finishing the course in 7:02.</li>
-</ul></div>
-</section>
-
-<section id="skills">
-<h2>Skills</h2>
-<dl class="skills">
-<dt>CAD & mechanical design</dt><dd>SolidWorks, Autodesk Fusion 360</dd>
-<dt>Robotics & actuation</dt><dd>Arduino, servo motors, motor drivers</dd>
-<dt>Embedded systems</dt><dd>ESP32, ESP8266, Arduino, sensor interfacing</dd>
-<dt>Control engineering</dt><dd>MATLAB/Simulink, control systems</dd>
-<dt>Industrial automation</dt><dd>PLC programming, ladder logic</dd>
-<dt>Programming</dt><dd>Python, Java, MATLAB</dd>
-</dl>
-</section>
-
-<section id="education">
-<h2>Education</h2>
-<div class="edu"><div><h3>Vellore Institute of Technology, Chennai</h3>B.Tech in Mechatronics and Automation</div><div>2023 – 2027 · CGPA 8.62/10</div></div>
-</section>
+<section class="wrap"><div class="section-top reveal"><div><div class="mono label">03 / AT A GLANCE</div><h2>Curiosity,<br>put to work.</h2></div><p>Engineering is equal parts understanding the fundamentals and getting your hands dirty building something that works.</p></div><div class="numbers reveal"><div class="number"><strong>8.62</strong><span>CGPA / 10</span></div><div class="number"><strong>02</strong><span>Industry internships</span></div><div class="number"><strong>05</strong><span>Engineering projects</span></div></div></section>
+<section class="experience" id="experience"><div class="wrap"><div class="section-top reveal"><div><div class="mono label">04 / INDUSTRY EXPERIENCE</div><h2>Learning where<br>things get made.</h2></div><p>Factory-floor exposure to manufacturing systems, automation, maintenance practices and practical engineering design.</p></div><div class="timeline">
+ <article class="job reveal"><div class="job-date">MAY — JUN 2026<br>CHENNAI, INDIA</div><div><h3>Allison Transmission India</h3><div class="job-role">Summer Intern · Maintenance Department</div></div><ul><li>Gained exposure to automated manufacturing across CNC machining, material handling and assembly operations.</li><li>Studied machine maintenance, troubleshooting, TPM and reliability metrics including MTBF and MTTR.</li><li>Designed a 36-bolt continuity testing fixture in SolidWorks for component verification.</li></ul></article>
+ <article class="job reveal"><div class="job-date">JUN — JUL 2025<br>COIMBATORE, INDIA</div><div><h3>Pricol Limited</h3><div class="job-role">Summer Intern · Corporate Manufacturing Engineering</div></div><ul><li>Observed panel wiring, PLC-based workstations, sensors and industrial automation systems.</li><li>Designed electrical circuits in SolidWorks Electrical and developed Ladder Logic using Omron Sysmac Studio.</li><li>Simulated an energy monitoring system using an NJ101 PLC and NA5 HMI with Structured Text for real-time electrical parameter visualization.</li></ul></article>
+</div></div></section>
+<section class="wrap" id="skills"><div class="skills"><div class="skills-intro reveal"><div class="mono label">05 / CAPABILITIES</div><h2>A cross-disciplinary toolkit.</h2><p>I like connecting the physical system to the code and controls behind it — from the first CAD sketch to automation logic and simulation.</p></div><div class="skill-list reveal delay1">
+ <div class="skill-row"><h3>ROBOTICS &amp; EMBEDDED</h3><p>Arduino · ESP32 · ESP8266 · Sensor Interfacing · Motor Drivers</p></div><div class="skill-row"><h3>PROGRAMMING</h3><p>Python · OpenCV · Arduino IDE · MATLAB · Java</p></div><div class="skill-row"><h3>MECHANICAL DESIGN</h3><p>SolidWorks · Autodesk Fusion 360</p></div><div class="skill-row"><h3>AUTOMATION &amp; CONTROL</h3><p>PLC Programming · Ladder Logic · Structured Text · MATLAB / Simulink</p></div>
+</div></div></section>
+<section class="education" id="about"><div class="wrap"><div class="section-top reveal"><div><div class="mono label">06 / THE FOUNDATION</div><h2>Learning by<br>designing &amp; doing.</h2></div><p>Building a multidisciplinary foundation through coursework, team projects and hands-on engineering activities.</p></div><div class="edu-card reveal"><div><div class="mono label">2023 — 2027 · CHENNAI, INDIA</div><h3>Vellore Institute of Technology, Chennai</h3><p>B.Tech. · Mechatronics and Automation</p></div><div class="cgpa">8.62<small>CGPA / 10</small></div></div><div class="activities"><article class="activity reveal"><div class="mono label">ROBOTICS / HERC</div><h3>MOVIS Mechanical Team · NASA HERC 2026</h3><p>Worked on chassis design and rocker-bogie suspension, plus fabrication, assembly and testing. The team placed 6th of 72 teams worldwide with a 7:02 time, one of only 7 to complete the whole course.</p></article><article class="activity reveal delay1"><div class="mono label">CAMPUS / COMMUNITY</div><h3>Robotics Club</h3><p>Participated in robotics activities, workshops and student-led engineering initiatives; volunteered at Robotica and contributed to Rev Up Arduino.</p></article></div></div></section>
+<section class="contact" id="contact"><div class="wrap contact-inner"><div class="reveal"><div class="mono">07 / START A CONVERSATION</div><h2>Let's make<br>it happen.</h2><p>Interested in connecting with teams working on automation, robotics and engineering innovation. Have an opportunity or an interesting problem? Let's talk.</p></div><div class="contact-links reveal delay1"><a href="mailto:reyoshal@gmail.com">reyoshal@gmail.com <span>↗</span></a><a href="tel:+919345199673">+91 93451 99673 <span>↗</span></a><a href="#top">BACK TO TOP <span>↑</span></a></div></div></section>
 </main>
+<footer class="wrap"><span>© <span id="year"></span> REYOSHAL JUDE J</span><span>MECHATRONICS · AUTOMATION · CHENNAI, INDIA</span><span>BUILT TO MOVE.</span></footer>
+<script>
+const cursor=document.getElementById('cursor');
+if(matchMedia('(pointer:fine)').matches){document.addEventListener('mousemove',e=>{cursor.style.left=e.clientX+'px';cursor.style.top=e.clientY+'px'});document.querySelectorAll('a,button,.project').forEach(el=>{el.addEventListener('mouseenter',()=>cursor.classList.add('big'));el.addEventListener('mouseleave',()=>cursor.classList.remove('big'))})}
+const progress=document.getElementById('progress');addEventListener('scroll',()=>{let max=document.documentElement.scrollHeight-innerHeight;progress.style.width=(max>0?scrollY/max*100:0)+'%'},{passive:true});
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target)}}),{threshold:.12});document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+document.getElementById('menu').addEventListener('click',()=>document.getElementById('navlinks').classList.toggle('open'));document.querySelectorAll('.navlinks a').forEach(a=>a.addEventListener('click',()=>document.getElementById('navlinks').classList.remove('open')));
+document.querySelectorAll('.filter').forEach(btn=>btn.addEventListener('click',()=>{document.querySelectorAll('.filter').forEach(b=>b.classList.remove('active'));btn.classList.add('active');let f=btn.dataset.filter;document.querySelectorAll('.project').forEach(card=>card.hidden=!(f==='all'||card.dataset.category.split(' ').includes(f)))}));
+document.getElementById('year').textContent=new Date().getFullYear();
 
-<footer><div class="wrap">Reach me at <a href="mailto:reyoshal@gmail.com" style="color:var(--accent)">reyoshal@gmail.com</a> or +91 93451 99673.</div></footer>
-</body>
-</html>
+
+const boltGrid=document.getElementById('bolt-grid');
+if(boltGrid){
+ const ns='http://www.w3.org/2000/svg';
+ for(let r=0;r<6;r++){for(let c=0;c<6;c++){
+  const g=document.createElementNS(ns,'g');g.setAttribute('class','bolt');g.setAttribute('transform',`translate(${132+c*71} ${126+r*29})`);
+  const hex=document.createElementNS(ns,'path');hex.setAttribute('class','bolt');hex.setAttribute('d','M-8 -5 L0 -10 L8 -5 L8 5 L0 10 L-8 5Z');
+  const core=document.createElementNS(ns,'circle');core.setAttribute('class','bolt-center');core.setAttribute('r','2.5');
+  g.append(hex,core);boltGrid.appendChild(g);
+ }}
+ const bolts=[...boltGrid.querySelectorAll('.bolt')];let idx=0;
+ setInterval(()=>{bolts.forEach(b=>b.classList.remove('active'));for(let n=0;n<6;n++){const i=(idx+n)%36;bolts[i].classList.add('active')}idx=(idx+6)%36},520);
+}
+
+
+</script></body></html>
